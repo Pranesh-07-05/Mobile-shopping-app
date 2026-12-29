@@ -14,14 +14,15 @@
     }
 
     body {
-      height: 100vh;
+      min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
+      padding: 24px;
       background: linear-gradient(135deg, #1f1c2c, #928dab);
       color: white;
       text-align: center;
-      overflow: hidden;
+      overflow-x: hidden;
     }
 
     .container {
@@ -86,6 +87,13 @@
       0% { transform: translateY(0px); }
       50% { transform: translateY(-15px); }
       100% { transform: translateY(0px); }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 32px; }
+      p { font-size: 16px; }
+      img { width: 200px; }
+      .btn { padding: 12px 32px; font-size: 16px; }
     }
 
   </style>
